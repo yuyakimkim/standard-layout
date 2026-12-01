@@ -278,7 +278,6 @@ a:link, a:visited, a:hover, a:active {
     display: block;
     font-size: 0;
     transition: opacity 0.15s;
-    position: relative;  /* ← この行を追加 */
 }
 .ranking .ranking-item a:hover{
     opacity: 0.8;
@@ -294,31 +293,21 @@ a:link, a:visited, a:hover, a:active {
     vertical-align: top;
     font-size: 1.2rem;
     line-height: 1.5;
-    margin-left: 25px;  /* ← この行を追加：画像と番号の右側に余白を作る */
 }
 .ranking .order {
     display: inline-block;
     width: 18px;
     height: 18px;
-    /*margin: 0 10px;*/
-    margin: 0;           /* ← 変更：margin を 0 に */
+    margin: 0 10px;
     border: 1px solid #ccc;
     color: #aaa;
-    background-color: #fff;
     vertical-align: 20px;
     text-align: center;
     font-weight: bold;
     line-height: 16px;
-    border-radius: 50%;
-    position: absolute;  /* ← 保持 */
-    top: -9px;          /* ← 変更：画像の上部 */
-    left: 45px;        /* ← 変更：画像の右側 */
-    z-index: 10;
-    /*
     -webkit-transform: rotate(45deg);
     -ms-transform: rotate(45deg);
     transform: rotate(45deg);
-    */
 }
 .ranking .ranking-item:nth-of-type(1) .order,
 .ranking .ranking-item:nth-of-type(2) .order,
@@ -342,10 +331,9 @@ a:link, a:visited, a:hover, a:active {
     counter-increment: ranking;
     display: inline-block;
     font-size: 1.0rem;
-    /* 回転を無効（ひし形から丸に変更） */
-    /*-webkit-transform: rotate(-45deg);*/
-    /*-ms-transform: rotate(-45deg);*/
-    /*transform: rotate(-45deg);*/
+    -webkit-transform: rotate(-45deg);
+    -ms-transform: rotate(-45deg);
+    transform: rotate(-45deg);
 }
 .documents {
     margin: 10px 10px 30px;
